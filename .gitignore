@@ -1,0 +1,20 @@
+# Echo model assets (downloaded by the installer, not shipped)
+echo/models/
+*.onnx
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Logs / state (live at ~/.openjarvis/, never in the repo)
+*.log
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/

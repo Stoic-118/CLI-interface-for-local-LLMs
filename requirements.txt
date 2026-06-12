@@ -1,0 +1,13 @@
+# Extra Python packages Echo needs, on top of an OpenJarvis install.
+# Install these INTO the OpenJarvis virtualenv (scripts/install.ps1 does this).
+#
+# NOTE: `openjarvis` itself is NOT here — it is not on PyPI. Install OpenJarvis
+# first via its own installer (see INSTALL.md); `rich` and `numpy` come with it.
+
+prompt_toolkit>=3.0      # bottom-anchored input box, pickers, key bindings
+faster-whisper>=1.0      # speech-to-text (voice mode), local
+kokoro-onnx>=0.4         # text-to-speech via ONNX (no PyTorch needed)
+soundfile>=0.12          # audio file I/O
+sounddevice>=0.4         # microphone capture / speaker playback
+pyperclip>=1.8           # /copy to clipboard
+fastembed>=0.3           # local embeddings for chat-with-your-files (RAG)
